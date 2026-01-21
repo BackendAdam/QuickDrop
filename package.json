@@ -1,7 +1,19 @@
 {
-  "name": "transferfiles",
-  "version": "0.1.0",
-  "private": true,
+  "name": "quickdrop",
+  "version": "1.0.0",
+  "description": "Self-hosted file and text sharing for your local network",
+  "keywords": [
+    "file-sharing",
+    "airdrop",
+    "local-network",
+    "self-hosted",
+    "nextjs"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/quickdrop.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
